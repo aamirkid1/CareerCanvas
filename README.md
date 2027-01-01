@@ -491,7 +491,7 @@ Potential improvements for future versions include:
 
 ## Author
 
-** Mohd Aaqib**
+ Mohd Aaqib
 
 B.Tech – Computer Engineering  
 Honours in Artificial Intelligence and Machine Learning
