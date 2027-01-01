@@ -1,0 +1,181 @@
+
+.export-page {
+  min-height: 100vh;
+  background: #fffbf0;
+  color: #202938;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.export-toolbar {
+  min-height: 70px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #fff;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.export-brand strong {
+  color: #0878ee;
+  font-size: 19px;
+}
+
+.export-brand span {
+  color: #77808e;
+  font-size: 13px;
+}
+
+.export-toolbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.export-back-button,
+.export-download-button {
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.export-back-button {
+  color: #245b9c;
+  background: #edf3fb;
+}
+
+.export-back-button:hover {
+  background: #dce9f8;
+}
+
+.export-download-button {
+  color: #fff;
+  background: #0878ee;
+}
+
+.export-download-button:hover {
+  background: #0564ca;
+}
+
+.export-download-button:disabled,
+.export-back-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.export-main {
+  width: min(1050px, 94%);
+  margin: 34px auto 55px;
+}
+
+.export-heading {
+  margin-bottom: 20px;
+}
+
+.export-heading p {
+  margin: 0 0 7px;
+  color: #0878ee;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.export-heading h1 {
+  margin: 0 0 7px;
+  font-size: 29px;
+}
+
+.export-heading span {
+  color: #78818e;
+  font-size: 13px;
+}
+
+.export-document-wrapper {
+  padding: 22px;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e7eaf0;
+  border-radius: 12px;
+}
+
+.export-pdf-target {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.export-pdf-target .pc-document {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  box-shadow: none;
+}
+
+.export-error {
+  margin-bottom: 16px;
+  padding: 13px 16px;
+  color: #a32929;
+  background: #fff0f0;
+  border: 1px solid #f1caca;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.export-bottom-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.export-message {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: #fffbf0;
+}
+
+.export-message p {
+  color: #78818e;
+}
+
+.export-message button {
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #0878ee;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .export-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .export-toolbar-actions button {
+    flex: 1;
+  }
+
+  .export-document-wrapper {
+    padding: 8px;
+  }
+
+  .export-bottom-actions {
+    flex-direction: column;
+  }
+
+  .export-bottom-actions button {
+    width: 100%;
+  }
+}
